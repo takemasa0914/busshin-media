@@ -3,7 +3,7 @@ module.exports = {
     "bridge": [
       "仏教と心理学",
       "死別、慈悲、生きる意味。身近な問いを、仏教と心理学の両方から考えます。",
-      "buddhism-and-psychology mindfulness buddhist-psychology grief ideal compassion as-is kindness meaning ai-counsel writing luck ai happiness when-well",
+      "buddhism-and-psychology mindfulness buddhist-psychology grief ideal compassion as-is kindness meaning ai-counsel writing luck ai happiness when-well anxiety-buddhism-psychology",
       1
     ],
     "buddhism": [
@@ -33,7 +33,7 @@ module.exports = {
     "shin": [
       "浄土真宗",
       "親鸞聖人の教えから、お念仏や法事の疑問まで。浄土真宗本願寺派の立場から紹介します。",
-      "shin-buddhism incense forty-nine other-power obon nembutsu funeral hoonko sutras hearing shoshinge letters memorial amida-sutra ojo",
+      "shin-buddhism incense forty-nine other-power obon nembutsu funeral hoonko sutras hearing shoshinge letters memorial amida-sutra ojo joya-no-kane-108",
       8
     ]
   },
@@ -583,6 +583,10 @@ module.exports = {
     "ojoRef": [
       "浄土真宗本願寺派「いのちを終えるとどうなる？」",
       "https://www.hongwanji.or.jp/faq/knowledge/000261.html"
+    ],
+    "ndlJoya": [
+      "国立国会図書館「レファレンス協同データベース」除夜の鐘を108回突く根拠について",
+      "https://crd.ndl.go.jp/reference/entry/index.php?id=1000203524"
     ]
   }
 }
