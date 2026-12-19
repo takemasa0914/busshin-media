@@ -9,7 +9,7 @@ module.exports = {
     "buddhism": [
       "仏教入門",
       "お釈迦さまが見つめた苦しみから、縁起や無常、煩悩といった言葉を読み解きます。",
-      "truths eight-sufferings buddha impermanence three-jewels dependent middle-way karma self dana poisons higan attachment right-speech bodhisattva",
+      "truths eight-sufferings buddha impermanence three-jewels dependent middle-way karma self dana poisons higan attachment right-speech bodhisattva mottainai",
       5
     ],
     "psychology": [
@@ -587,6 +587,14 @@ module.exports = {
     "ndlJoya": [
       "国立国会図書館「レファレンス協同データベース」除夜の鐘を108回突く根拠について",
       "https://crd.ndl.go.jp/reference/entry/index.php?id=1000203524"
+    ],
+    "mottainaiRef": [
+      "浄土真宗本願寺派「仏教語豆事典」もったいない",
+      "https://www.hongwanji.or.jp/mioshie/words/002657.html"
+    ],
+    "guiltRef": [
+      "米国心理学会 心理学辞典「guilt」（英語）",
+      "https://dictionary.apa.org/guilt"
     ]
   }
 }
