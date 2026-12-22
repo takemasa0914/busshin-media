@@ -9,7 +9,7 @@ module.exports = {
     "buddhism": [
       "仏教入門",
       "お釈迦さまが見つめた苦しみから、縁起や無常、煩悩といった言葉を読み解きます。",
-      "truths eight-sufferings buddha impermanence three-jewels dependent middle-way karma self dana poisons higan attachment right-speech bodhisattva mottainai",
+      "truths eight-sufferings buddha impermanence three-jewels dependent middle-way karma self dana poisons higan attachment right-speech bodhisattva mottainai ichigo-ichie",
       5
     ],
     "psychology": [
@@ -595,6 +595,10 @@ module.exports = {
     "guiltRef": [
       "米国心理学会 心理学辞典「guilt」（英語）",
       "https://dictionary.apa.org/guilt"
+    ],
+    "ndlIchigoIchie": [
+      "国立国会図書館「レファレンス協同データベース」一期一会（いちごいちえ）について知りたい。",
+      "https://crd.ndl.go.jp/reference/entry/index.php?id=1000129064&page=ref_view"
     ]
   }
 }
