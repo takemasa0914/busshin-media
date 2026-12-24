@@ -33,7 +33,7 @@ module.exports = {
     "shin": [
       "浄土真宗",
       "親鸞聖人の教えから、お念仏や法事の疑問まで。浄土真宗本願寺派の立場から紹介します。",
-      "shin-buddhism incense forty-nine other-power obon nembutsu funeral hoonko sutras hearing shoshinge letters memorial amida-sutra ojo joya-no-kane-108",
+      "shin-buddhism incense forty-nine other-power obon nembutsu funeral hoonko sutras hearing shoshinge letters memorial amida-sutra ojo joya-no-kane-108 bonno-nakusu",
       8
     ]
   },
@@ -599,6 +599,18 @@ module.exports = {
     "ndlIchigoIchie": [
       "国立国会図書館「レファレンス協同データベース」一期一会（いちごいちえ）について知りたい。",
       "https://crd.ndl.go.jp/reference/entry/index.php?id=1000129064&page=ref_view"
+    ],
+    "hongwanjiMioshie": [
+      "浄土真宗本願寺派 ご門主法話（ご親教）「浄土真宗のみ教え」",
+      "https://www.hongwanji.or.jp/message/m_001492.html"
+    ],
+    "thoughtSuppression": [
+      "米国心理学会 心理学辞典「thought suppression」（英語）",
+      "https://dictionary.apa.org/thought-suppression"
+    ],
+    "apaAct": [
+      "米国心理学会 心理学辞典「acceptance and commitment therapy (ACT)」（英語）",
+      "https://dictionary.apa.org/acceptance-and-commitment-therapy"
     ]
   }
 }
