@@ -33,7 +33,7 @@ module.exports = {
     "shin": [
       "浄土真宗",
       "親鸞聖人の教えから、お念仏や法事の疑問まで。浄土真宗本願寺派の立場から紹介します。",
-      "shin-buddhism incense forty-nine other-power obon nembutsu funeral hoonko sutras hearing shoshinge letters memorial amida-sutra ojo joya-no-kane-108 bonno-nakusu",
+      "shin-buddhism incense forty-nine other-power obon nembutsu funeral hoonko sutras hearing shoshinge letters memorial amida-sutra ojo joya-no-kane-108 bonno-nakusu namu-meaning",
       8
     ]
   },
@@ -611,6 +611,18 @@ module.exports = {
     "apaAct": [
       "米国心理学会 心理学辞典「acceptance and commitment therapy (ACT)」（英語）",
       "https://dictionary.apa.org/acceptance-and-commitment-therapy"
+    ],
+    "namuNamas": [
+      "浄土真宗本願寺派（西本願寺）「無限の光」",
+      "https://www.hongwanji.or.jp/mioshie/story/000654.html"
+    ],
+    "namuKimyo": [
+      "浄土真宗本願寺派（西本願寺）「救いのはたらき 『つれてゆくぞの親のよびごえ』」",
+      "https://www.hongwanji.or.jp/mioshie/story/002759.html"
+    ],
+    "secondaryControl": [
+      "米国心理学会 心理学辞典「secondary control」（英語）",
+      "https://dictionary.apa.org/secondary-control"
     ]
   }
 }
