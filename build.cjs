@@ -7,6 +7,9 @@ const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replace
 function write(file,s){let p=path.join(base,file);fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,s)}
 fs.mkdirSync(base,{recursive:true})
 fs.cpSync('assets',base+'/assets',{recursive:true})
+// スライドは発表用。サイトマップ・記事一覧・検索には登録しない。
+fs.rmSync(base+'/slides',{recursive:true,force:true})
+if(fs.existsSync('slides'))fs.cpSync('slides',base+'/slides',{recursive:true})
 const A={},slugs=Object.values(C).flatMap(c=>words(c[2])),data=[]
 for(const f of fs.readdirSync('content').filter(f=>f.endsWith('.md'))){
  const id=f.slice(0,-3)

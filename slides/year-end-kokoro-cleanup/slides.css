@@ -1,0 +1,57 @@
+:root{--bg:#f7f2e9;--ink:#2a2320;--sub:#6d5f55;--accent:#8e2f2a;--accent2:#c9a45c;--card:#fffdf8;--line:#e3d8c6}
+body.shimaneai{--bg:#0f1b2d;--ink:#f4f7fb;--sub:#a9b8cc;--accent:#3fc1c9;--accent2:#f2b84b;--card:#16263d;--line:#2a3d59}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:#111;overflow:hidden;font-family:"Noto Sans JP","Noto Sans CJK JP",sans-serif}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform:translate(-50%,-50%);transform-origin:center center;background:var(--bg);color:var(--ink);overflow:hidden}
+.slide{position:absolute;inset:0;display:none;padding:64px 88px 72px;flex-direction:column;justify-content:center}
+.slide.active{display:flex}
+.slide:first-of-type{display:flex}
+#stage.js .slide:first-of-type:not(.active){display:none}
+.slide::before{content:"";position:absolute;left:0;top:0;bottom:0;width:14px;background:var(--accent)}
+.kicker{font-size:24px;font-weight:700;letter-spacing:.18em;color:var(--accent);margin-bottom:18px}
+h1,h2{font-family:"Noto Serif JP","Noto Serif CJK JP",serif;margin:0;font-weight:700;line-height:1.35;letter-spacing:.02em;text-wrap:balance;word-break:auto-phrase;line-break:strict}
+h2{font-size:60px}
+.title h1{font-size:76px;line-height:1.3}
+.title .sub{margin-top:30px;font-size:32px;color:var(--sub);font-weight:500}
+.body{margin-top:30px;font-size:38px;line-height:1.7;font-weight:500;text-wrap:pretty;word-break:auto-phrase;line-break:strict}
+ul{margin:30px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:18px}
+li{font-size:38px;line-height:1.5;font-weight:500;padding-left:52px;position:relative}
+li::before{content:"";position:absolute;left:6px;top:.55em;width:22px;height:22px;border-radius:50%;background:var(--accent2)}
+.list li{counter-increment:n}
+ol.num{counter-reset:n;margin:30px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:18px}
+ol.num li{counter-increment:n;font-size:38px;line-height:1.5;font-weight:500;padding-left:76px;position:relative}
+ol.num li::before{content:counter(n);position:absolute;left:0;top:.05em;width:54px;height:54px;border-radius:50%;background:var(--accent);color:#fff;font-size:30px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.question h2{font-size:68px}
+.quote blockquote{margin:0;font-family:"Noto Serif JP",serif;font-size:58px;line-height:1.55;font-weight:700;text-wrap:balance;word-break:auto-phrase;line-break:strict;padding-left:40px;border-left:8px solid var(--accent2)}
+.quote .body{font-size:30px;color:var(--sub)}
+.practice{background:var(--card)}
+.summary h2{color:var(--accent)}
+.closing{align-items:center;text-align:center}
+.closing h2{font-size:64px}
+.closing::before{width:100%;height:14px;bottom:auto}
+.foot{position:absolute;left:88px;right:88px;bottom:26px;display:flex;justify-content:space-between;font-size:20px;color:var(--sub);letter-spacing:.06em}
+.bar{position:absolute;left:0;bottom:0;height:6px;background:var(--accent);transition:width .25s}
+.notes{display:none}
+body.shownotes .notes{display:block;position:absolute;left:0;right:0;bottom:0;max-height:38%;overflow:auto;background:rgba(0,0,0,.86);color:#fff;font-size:24px;line-height:1.6;padding:18px 28px;z-index:5}
+#hint{position:fixed;right:10px;bottom:8px;color:#888;font-size:12px;font-family:sans-serif}
+@media (pointer:coarse),(max-height:480px),(max-width:900px){#hint{display:none}}
+.foot .dt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-right:24px}
+.foot .pg{white-space:nowrap}
+@media (orientation:portrait) and (max-width:900px){
+ /* 縦向きスマホ：16:9の枠をやめ、画面全体を使って文字を大きくする */
+ #stage{width:100vw!important;height:100vh!important;height:100dvh!important;transform:translate(-50%,-50%)!important}
+ .slide{padding:9vh 8vw 10vh}
+ .kicker{font-size:4.2vw;margin-bottom:3vh}
+ h2{font-size:9.2vw}.title h1{font-size:10vw}.title .sub{font-size:5vw;margin-top:4vh}
+ .body{font-size:6vw;margin-top:4vh}
+ ul,ol.num{margin-top:4vh;gap:2.4vh}
+ li,ol.num li{font-size:5.6vw;word-break:auto-phrase}
+ li{padding-left:7vw}li::before{width:3.4vw;height:3.4vw}
+ ol.num li{padding-left:12vw}ol.num li::before{width:8.5vw;height:8.5vw;font-size:4.6vw}
+ .question h2{font-size:9.6vw}
+ .quote blockquote{font-size:8.4vw;padding-left:5vw}
+ .closing h2{font-size:9vw}
+ .foot{left:8vw;right:8vw;bottom:3vh;font-size:3.4vw}
+ .foot .dt{display:none}
+ .foot{justify-content:flex-end}
+}
