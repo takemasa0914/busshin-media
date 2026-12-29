@@ -33,7 +33,7 @@ module.exports = {
     "shin": [
       "浄土真宗",
       "親鸞聖人の教えから、お念仏や法事の疑問まで。浄土真宗本願寺派の立場から紹介します。",
-      "shin-buddhism incense forty-nine other-power obon nembutsu funeral hoonko sutras hearing shoshinge letters memorial amida-sutra ojo joya-no-kane-108 bonno-nakusu namu-meaning",
+      "shin-buddhism incense forty-nine other-power obon nembutsu funeral hoonko sutras hearing shoshinge letters memorial amida-sutra ojo joya-no-kane-108 bonno-nakusu namu-meaning shinran-echigo",
       8
     ]
   },
@@ -623,6 +623,26 @@ module.exports = {
     "secondaryControl": [
       "米国心理学会 心理学辞典「secondary control」（英語）",
       "https://dictionary.apa.org/secondary-control"
+    ],
+    "shinranLife": [
+      "浄土真宗本願寺派総合研究所「親鸞聖人のご生涯」",
+      "https://j-soken.jp/hongwanji/239"
+    ],
+    "echigoKyogyo": [
+      "浄土真宗本願寺派総合研究所 浄土真宗聖典オンライン「顕浄土真実教行証文類（教行信証）」",
+      "https://j-soken.net/commentary/chu/0004/"
+    ],
+    "echigoGoden": [
+      "浄土真宗本願寺派総合研究所 浄土真宗聖典オンライン「御伝鈔」",
+      "https://j-soken.net/commentary/chu/0027/"
+    ],
+    "echigoShinshin": [
+      "真宗教団連合「親鸞聖人を訪ねて」越前～越後（1207年～1214年）",
+      "https://shin.gr.jp/shinran/echigo.html"
+    ],
+    "ptGrowth": [
+      "米国心理学会 心理学辞典「posttraumatic growth」（英語）",
+      "https://dictionary.apa.org/posttraumatic-growth"
     ]
   }
 }
