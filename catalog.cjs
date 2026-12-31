@@ -3,7 +3,7 @@ module.exports = {
     "bridge": [
       "仏教と心理学",
       "死別、慈悲、生きる意味。身近な問いを、仏教と心理学の両方から考えます。",
-      "buddhism-and-psychology mindfulness buddhist-psychology grief ideal compassion as-is kindness meaning ai-counsel writing luck ai happiness when-well anxiety-buddhism-psychology",
+      "buddhism-and-psychology mindfulness buddhist-psychology grief ideal compassion as-is kindness meaning ai-counsel writing luck ai happiness when-well anxiety-buddhism-psychology sumimasen-arigatou",
       1
     ],
     "buddhism": [
@@ -316,6 +316,18 @@ module.exports = {
     ]
   },
   "sources": {
+    "sousai": [
+      "浄土真宗本願寺派「浄土真宗本願寺派宗制」",
+      "https://www.hongwanji.or.jp/info/reiki_int/reiki_honbun/x034RG00000001.html"
+    ],
+    "hongwanjiHoonNembutsu": [
+      "浄土真宗本願寺派「ご恩報謝のお念仏－絶えずよび続けてくださっている阿弥陀さま－」",
+      "https://www.hongwanji.or.jp/mioshie/story/001208.html"
+    ],
+    "psychGratitudeRecord": [
+      "日本心理学会「感謝の記録を味わい，伝える」",
+      "https://psych.or.jp/publication/world110/pw10/"
+    ],
     "science": [
       "日本心理学会「高校生の皆さんへ」",
       "https://psych.or.jp/highschool/student/"
