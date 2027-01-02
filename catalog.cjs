@@ -3,7 +3,7 @@ module.exports = {
     "bridge": [
       "仏教と心理学",
       "死別、慈悲、生きる意味。身近な問いを、仏教と心理学の両方から考えます。",
-      "buddhism-and-psychology mindfulness buddhist-psychology grief ideal compassion as-is kindness meaning ai-counsel writing luck ai happiness when-well anxiety-buddhism-psychology sumimasen-arigatou",
+      "buddhism-and-psychology mindfulness buddhist-psychology grief ideal compassion as-is kindness meaning ai-counsel writing luck ai happiness when-well anxiety-buddhism-psychology sumimasen-arigatou amida-smile",
       1
     ],
     "buddhism": [
@@ -316,6 +316,26 @@ module.exports = {
     ]
   },
   "sources": {
+    "hongwanjiBeginner": [
+      "浄土真宗本願寺派「はじめての浄土真宗」",
+      "https://www.hongwanji.or.jp/mioshie/beginner.html"
+    ],
+    "hongwanjiChikaiSmile": [
+      "浄土真宗本願寺派「『私たちのちかい』についての親教」（PDF）",
+      "https://www.hongwanji.or.jp/850800houyou/upload_assets/002033-1.pdf"
+    ],
+    "hongwanjiButsudanMirror": [
+      "浄土真宗本願寺派「本当の姿を映す鏡」",
+      "https://www.hongwanji.or.jp/faq/knowledge/000264.html"
+    ],
+    "hongwanjiWaganAigo": [
+      "浄土真宗本願寺派「身勝手な優しさ」",
+      "https://www.hongwanji.or.jp/mioshie/story/001209.html"
+    ],
+    "psychFacialMimicry": [
+      "日本心理学会 心理学ワールド89号「顔と顔のつながり─コミュニケーションにおける表情同調」",
+      "https://psych.or.jp/publication/world089/pw03/"
+    ],
     "sousai": [
       "浄土真宗本願寺派「浄土真宗本願寺派宗制」",
       "https://www.hongwanji.or.jp/info/reiki_int/reiki_honbun/x034RG00000001.html"
